@@ -1,0 +1,236 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fffaf5;
+    color: #59443e;
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+header {
+    background-color: #8e5962;
+    color: white;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logotipo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #ffe8df;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-btn {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    color: #f4c5b5;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background-color: #f5e3dc;
+}
+
+.hero h2 {
+    color: #8e5962;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    color: #70564d;
+    font-size: 16px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: #b8757c;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: #945760;
+}
+
+
+.menu-section {
+    padding: 45px 10%;
+}
+
+.section-title {
+    color: #8e5962;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 25px;
+    font-size: 29px;
+}
+
+.cards-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.cake-card {
+    background-color: #f7e8df;
+    padding: 25px;
+    border-radius: 18px;
+    width: 33.3%;
+    border-bottom: 5px solid #b8757c;
+    transition: 0.3s;
+}
+
+.cake-card:hover {
+    transform: translateY(-5px);
+}
+
+.cake-card h3 {
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #8e5962;
+}
+
+.cake-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.price {
+    color: #71816b;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.order-section {
+    padding: 30px 10% 45px;
+}
+
+.order-form {
+    background-color: white;
+    border: 2px solid #efd4c9;
+    border-radius: 18px;
+    padding: 25px;
+    width: 50%;
+}
+
+.order-form p {
+    font-size: 14px;
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.order-form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #8e5962;
+}
+
+.order-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9b5aa;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.order-form button {
+    background-color: #b8757c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: 'DM Sans', sans-serif;
+    transition: 0.3s;
+}
+
+.order-form button:hover {
+    background-color: #945760;
+}
+
+
+footer {
+    background-color: #8e5962;
+    color: #fffaf5;
+    padding: 25px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+footer h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        text-align: center;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .cards-grid {
+        flex-direction: column;
+    }
+
+    .cake-card {
+        width: 100%;
+    }
+
+    .order-form {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
